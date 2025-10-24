@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ci5mqq2velt7a"]
+
+[ext_resource type="Script" uid="uid://cy7b185cmynjg" path="res://addons/vision_manager/Component/vision_manager_component.gd" id="1_j0tsr"]
+
+[node name="VisionManagerComponent" type="Node3D"]
+script = ExtResource("1_j0tsr")
+rotation_angle = 270.0
